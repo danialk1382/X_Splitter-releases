@@ -1,0 +1,11 @@
+{
+  "version": "0.1.22",
+  "notes": "Blocked sites now open in apps routed through a VPN: a filtered DNS answer (the block page) no longer wins over the real one from the VPN's resolver. Restart your browser after updating.",
+  "pub_date": "2026-12-04T15:29:18.735Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdiNXRkc0xGSzZ0SlIxSDBNWFRpVmFUNHp6NS9oRHdaaXhLNlBSSzJOVnNTOXFrTCs3N0l4MG5UUnFabjdoM3VZZ1hNMHVpZmhqM2FWcWlwWmU2ZTl2dFdacVFnYUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4MTU4CWZpbGU6WFNwbGl0dGVyXzAuMS4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIyCldRTWRQZWR3ZkNYK0M1U3ZhYTJNaHQzSm1OUUxTZktReU9NbUVOdDlETlFTUTZsRTM1NGtVUFAwKy9DeERiSnMyeE1TWmRLQkFuZ2l6V0h6SlBMUEJRPT0K",
+      "url": "https://raw.githubusercontent.com/danialk1382/X_Splitter-releases/main/XSplitter_0.1.22_x64-setup.exe"
+    }
+  }
+}
