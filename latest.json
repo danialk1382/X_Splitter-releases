@@ -1,0 +1,11 @@
+{
+  "version": "0.1.23",
+  "notes": "Fixes per-app routing that could stop working with a \"WinDivertOpen failed\" error and then refuse to start again. Installing this update also clears the stuck network driver. If the error is still shown afterwards, use Restart (not Shut down) in Windows once.",
+  "pub_date": "2026-12-14T17:49:23.649Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdiNXRkc0xGSzRLWWVPUldxbE0xeW9KSzdjcHM5Uit4clVWODJnMTdZNGFBcTlLTHEwOWMvY1BIeWVUaDlkK2ZyN2JLYVZYa3FITUFtOWYyUFZETHdzQXZ5NExIV0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjcwNTYzCWZpbGU6WFNwbGl0dGVyXzAuMS4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIzCm94dGNoMk4ya1ZvNXo1M1JLTW12bHI0bnhzRU9NUTNBS2w5ZXhJbUNDYk1lMlVoZzM1ZG1FTWszTlZSTVhzQy9ZbWJyOGpJRmdHMWs4NGNocjZCZkFnPT0K",
+      "url": "https://raw.githubusercontent.com/danialk1382/X_Splitter-releases/main/XSplitter_0.1.23_x64-setup.exe"
+    }
+  }
+}
