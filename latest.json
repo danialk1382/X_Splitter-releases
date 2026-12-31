@@ -1,0 +1,11 @@
+{
+  "version": "0.1.24",
+  "notes": "Windscribe connects reliably while the service is on. Rules keep working after an app updates itself. A global kill switch lets your VPN reconnect. Applying changes only the routes that differ. Clearer errors when starting or applying fails. Usage history is saved. Opening Settings no longer turns Game guard off. Damaged profiles are restored from a backup. The service folder is locked against other programs.",
+  "pub_date": "2026-12-31T08:03:09.810Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHdiNXRkc0xGSzZ5ejU0TXVRMlBTRHlRODVYNEMxWFZCMUJGd012VVU2YVM2OC8zcjdiYlVZSXBJZTUwRHhJZUtDZ25YR1BNZDdyNFpVWTRDQkZ3RFVEMEQ2Q3NHQ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA0MTg5CWZpbGU6WFNwbGl0dGVyXzAuMS4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjI0CktGRUpXSDhqWFpqU2RSQU96NGgxc0VDTHk5bnVyanZlNU54V3BXRDd2QTFGTUZpa1JZNXRTQUN6SmFxaGFKVTAzL2YrU00rYUVSSUw3TTBnNU5wVkFBPT0K",
+      "url": "https://raw.githubusercontent.com/danialk1382/X_Splitter-releases/main/XSplitter_0.1.24_x64-setup.exe"
+    }
+  }
+}
